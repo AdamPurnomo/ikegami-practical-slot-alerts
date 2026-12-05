@@ -1,14 +1,5 @@
 {
-  "available": [
-    {
-      "date": "20261206",
-      "time": "14:00"
-    },
-    {
-      "date": "20261206",
-      "time": "15:00"
-    }
-  ],
+  "available": [],
   "error": null,
   "alertLinkVersion": 2
 }
