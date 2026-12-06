@@ -5,6 +5,6 @@
       "time": "11:00"
     }
   ],
-  "error": null,
+  "error": "unexpected",
   "alertLinkVersion": 2
 }
