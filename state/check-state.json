@@ -1,10 +1,5 @@
 {
-  "available": [
-    {
-      "date": "20270108",
-      "time": "11:00"
-    }
-  ],
-  "error": "unexpected",
+  "available": [],
+  "error": null,
   "alertLinkVersion": 2
 }
